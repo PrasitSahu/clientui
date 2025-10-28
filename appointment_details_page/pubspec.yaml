@@ -1,0 +1,32 @@
+name: appointment_details_page
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Common UI & icon support
+  cupertino_icons: ^1.0.8
+
+  # For making REST API calls
+  http: ^1.2.0
+
+  # For formatting dates and times
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/avatar.png
